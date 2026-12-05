@@ -9017,7 +9017,12 @@
 {"affected":[{"package":{"ecosystem":"PyPI","name":"saql4l"},"versions":["1.1.0","1.0.5","1.1.1","1.1.3"]}],"id":"MAL-2026-21086","published":"2026-12-03T20:36:02Z","summary":"Malicious code in saql4l (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"pyregions-snowflake"},"versions":["3.9.1","3.9.2","3.9.4","3.9.5","3.9.6","3.9.7","3.9.8","3.9.9","3.9.10"]}],"id":"MAL-2026-2109","published":"2026-03-23T14:08:04Z","summary":"Malicious code in pyregions-snowflake (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"indpack"},"versions":["0.1.0"]}],"id":"MAL-2026-2114","published":"2026-03-20T15:31:24Z","summary":"Malicious code in indpack (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"mailreader"},"versions":["2.7.1","2.7.2"]}],"id":"MAL-2026-21148","published":"2026-12-04T20:30:38Z","summary":"Malicious code in mailreader (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"basic-crypt"},"versions":["1.5.2","1.5.3","1.5.4"]}],"id":"MAL-2026-21149","published":"2026-12-04T21:13:14Z","summary":"Malicious code in basic-crypt (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"nspack"},"versions":["0.1.0","0.1.2","0.1.3","0.1.4","0.1.5","0.1.6","0.1.8","0.1.9"]}],"id":"MAL-2026-2115","published":"2026-03-20T15:28:57Z","summary":"Malicious code in nspack (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"pyparserdecode"},"versions":["3.3.3","3.3.4"]}],"id":"MAL-2026-21154","published":"2026-12-04T23:32:51Z","summary":"Malicious code in pyparserdecode (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"apimpact-sync"},"versions":["1.0.0","1.0.1","1.0.2"]}],"id":"MAL-2026-21156","published":"2026-12-05T00:09:55Z","summary":"Malicious code in apimpact-sync (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"py-parsedecode"},"versions":["3.3.4"]}],"id":"MAL-2026-21157","published":"2026-12-05T10:55:42Z","summary":"Malicious code in py-parsedecode (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"reqpack"},"versions":["0.1.0"]}],"id":"MAL-2026-2116","published":"2026-03-20T15:31:13Z","summary":"Malicious code in reqpack (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"tui-ascii-art"},"versions":["0.1.0","0.1.1"]}],"id":"MAL-2026-2117","published":"2026-03-20T15:31:34Z","summary":"Malicious code in tui-ascii-art (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"logutilkit"},"versions":["1.0.1"]}],"id":"MAL-2026-2120","published":"2026-03-23T22:53:57Z","summary":"Malicious code in logutilkit (PyPI)"}
