@@ -1,5 +1,5 @@
 {
- "geprueft": "2026-12-07T13:29:22Z",
+ "geprueft": "2026-12-08T14:32:07Z",
  "products": [
   {
    "cycles": [
@@ -388,8 +388,12 @@
   {
    "cycles": [
     {
-     "cycle": "4.23",
+     "cycle": "4.24",
      "eol": false
+    },
+    {
+     "cycle": "4.23",
+     "eol": "2026-12-02"
     },
     {
      "cycle": "4.22",
@@ -6083,12 +6087,16 @@
   {
    "cycles": [
     {
+     "cycle": "3.10",
+     "eol": false
+    },
+    {
      "cycle": "3.9",
      "eol": false
     },
     {
      "cycle": "3.8",
-     "eol": false
+     "eol": "2027-05-24"
     },
     {
      "cycle": "3.7",
