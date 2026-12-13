@@ -9242,6 +9242,8 @@
 {"affected":[{"package":{"ecosystem":"PyPI","name":"zotero-mcp-server"},"versions":["0.18.1"]}],"id":"MAL-2026-21771","published":"2026-12-10T00:00:00Z","summary":"Malicious code in zotero-mcp-server (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"lm-sys"},"versions":["99.0.0"]}],"id":"MAL-2026-2178","published":"2026-03-25T05:04:34Z","summary":"Malicious code in lm-sys (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"python-glue"},"versions":["99.0.0"]}],"id":"MAL-2026-2179","published":"2026-03-25T05:04:37Z","summary":"Malicious code in python-glue (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"claude-utils"},"versions":["1.0.0","1.0.2","1.0.3"]}],"id":"MAL-2026-21798","published":"2026-12-12T22:40:12Z","summary":"Malicious code in claude-utils (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"lib-python-v1-1"},"versions":["1.1.0"]}],"id":"MAL-2026-21801","published":"2026-12-13T09:47:39Z","summary":"Malicious code in lib-python-v1-1 (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"auth0-ai-ms-agent"},"versions":["0.1.0"]}],"id":"MAL-2026-2184","published":"2026-03-25T06:52:53Z","summary":"Malicious code in auth0-ai-ms-agent (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"hy-api-utilities"},"versions":["0.2.10"]}],"id":"MAL-2026-2185","published":"2026-03-25T06:54:07Z","summary":"Malicious code in hy-api-utilities (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"vision-service-python-client"},"versions":["0.3.61"]}],"id":"MAL-2026-2186","published":"2026-03-25T06:56:22Z","summary":"Malicious code in vision-service-python-client (PyPI)"}
