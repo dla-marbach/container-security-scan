@@ -9281,6 +9281,17 @@
 {"affected":[{"package":{"ecosystem":"PyPI","name":"cli-anything-adguardhome"},"versions":["0.1.0"]}],"id":"MAL-2026-22068","published":"2026-12-18T20:34:00Z","summary":"Malicious code in cli-anything-adguardhome (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"pyhrev210"},"versions":["1.0.0"]}],"id":"MAL-2026-22069","published":"2026-12-18T20:49:08Z","summary":"Malicious code in pyhrev210 (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"rdxheal202"},"versions":["1.0.0","1.0.1","1.0.2","1.0.3","1.0.4"]}],"id":"MAL-2026-22077","published":"2026-12-19T07:47:22Z","summary":"Malicious code in rdxheal202 (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"orbit-sync"},"versions":["1.0.0"]}],"id":"MAL-2026-22080","published":"2026-12-19T09:18:19Z","summary":"Malicious code in orbit-sync (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"qorin-ui"},"versions":["1.0.0","1.2.3"]}],"id":"MAL-2026-22081","published":"2026-12-19T09:18:49Z","summary":"Malicious code in qorin-ui (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"qorin-widgets"},"versions":["1.0.0"]}],"id":"MAL-2026-22082","published":"2026-12-19T09:18:33Z","summary":"Malicious code in qorin-widgets (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"quartz-tools"},"versions":["1.0.0"]}],"id":"MAL-2026-22083","published":"2026-12-19T09:18:42Z","summary":"Malicious code in quartz-tools (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"rdxstealth211"},"versions":["1.0.0"]}],"id":"MAL-2026-22088","published":"2026-12-19T09:18:25Z","summary":"Malicious code in rdxstealth211 (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"memfix212"},"versions":["1.0.0"]}],"id":"MAL-2026-22089","published":"2026-12-19T10:01:06Z","summary":"Malicious code in memfix212 (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"pexalink"},"versions":["1.0.0"]}],"id":"MAL-2026-22094","published":"2026-12-19T10:59:52Z","summary":"Malicious code in pexalink (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"veltra-tools"},"versions":["1.0.0","1.1.0"]}],"id":"MAL-2026-22095","published":"2026-12-19T10:53:45Z","summary":"Malicious code in veltra-tools (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"nimbus-link"},"versions":["1.0.0"]}],"id":"MAL-2026-22096","published":"2026-12-19T11:03:23Z","summary":"Malicious code in nimbus-link (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"fixlayer213"},"versions":["1.0.0"]}],"id":"MAL-2026-22097","published":"2026-12-19T13:05:43Z","summary":"Malicious code in fixlayer213 (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"py-frame-helper"},"versions":["0.0.1"]}],"id":"MAL-2026-22105","published":"2026-12-19T21:14:07Z","summary":"Malicious code in py-frame-helper (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"magtape"},"versions":["0.3.0"]}],"id":"MAL-2026-2240","published":"2026-03-26T16:21:03Z","summary":"Malicious code in magtape (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"pacbot"},"versions":["1.0.1"]}],"id":"MAL-2026-2241","published":"2026-03-26T16:21:00Z","summary":"Malicious code in pacbot (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"somepentest-test-package"},"versions":["1.0.0"]}],"id":"MAL-2026-2242","published":"2026-03-26T20:06:44Z","summary":"Malicious code in somepentest-test-package (PyPI)"}
