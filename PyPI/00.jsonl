@@ -9292,6 +9292,11 @@
 {"affected":[{"package":{"ecosystem":"PyPI","name":"nimbus-link"},"versions":["1.0.0"]}],"id":"MAL-2026-22096","published":"2026-12-19T11:03:23Z","summary":"Malicious code in nimbus-link (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"fixlayer213"},"versions":["1.0.0"]}],"id":"MAL-2026-22097","published":"2026-12-19T13:05:43Z","summary":"Malicious code in fixlayer213 (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"py-frame-helper"},"versions":["0.0.1"]}],"id":"MAL-2026-22105","published":"2026-12-19T21:14:07Z","summary":"Malicious code in py-frame-helper (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"pyhrev214"},"versions":["1.0.0"]}],"id":"MAL-2026-22147","published":"2026-12-20T19:18:29Z","summary":"Malicious code in pyhrev214 (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"pyhrev217"},"versions":["1.0.0"]}],"id":"MAL-2026-22150","published":"2026-12-20T19:27:42Z","summary":"Malicious code in pyhrev217 (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"pyhrev218"},"versions":["1.0.0"]}],"id":"MAL-2026-22151","published":"2026-12-20T19:43:09Z","summary":"Malicious code in pyhrev218 (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"pyhrev219"},"versions":["1.0.0"]}],"id":"MAL-2026-22152","published":"2026-12-20T19:52:38Z","summary":"Malicious code in pyhrev219 (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"pyhrev220"},"versions":["1.0.0"]}],"id":"MAL-2026-22153","published":"2026-12-20T20:39:27Z","summary":"Malicious code in pyhrev220 (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"magtape"},"versions":["0.3.0"]}],"id":"MAL-2026-2240","published":"2026-03-26T16:21:03Z","summary":"Malicious code in magtape (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"pacbot"},"versions":["1.0.1"]}],"id":"MAL-2026-2241","published":"2026-03-26T16:21:00Z","summary":"Malicious code in pacbot (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"somepentest-test-package"},"versions":["1.0.0"]}],"id":"MAL-2026-2242","published":"2026-03-26T20:06:44Z","summary":"Malicious code in somepentest-test-package (PyPI)"}
