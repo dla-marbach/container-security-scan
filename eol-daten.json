@@ -1,5 +1,5 @@
 {
- "geprueft": "2026-12-24T10:30:19Z",
+ "geprueft": "2026-12-25T10:38:27Z",
  "products": [
   {
    "cycles": [
@@ -2412,6 +2412,10 @@
   },
   {
    "cycles": [
+    {
+     "cycle": "8.1",
+     "eol": false
+    },
     {
      "cycle": "8.0",
      "eol": false
