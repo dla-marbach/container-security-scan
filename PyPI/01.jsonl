@@ -9188,6 +9188,7 @@
 {"affected":[{"package":{"ecosystem":"PyPI","name":"adalflow"},"versions":["1.1.5","1.1.6","1.1.7","1.1.8","1.1.9","1.1.10","1.1.11","1.1.12","1.1.13"]}],"id":"MAL-2026-22343","published":"2026-12-24T23:54:20Z","summary":"Malicious code in adalflow (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"bitget-wallet-skill"},"versions":["1.0.0","1.0.1","1.0.2"]}],"id":"MAL-2026-22348","published":"2026-12-25T02:56:34Z","summary":"Malicious code in bitget-wallet-skill (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"centaur-sdk"},"versions":["0.0.1","0.1.0","0.1.1","0.2.0","1.0.0","1.0.1"]}],"id":"MAL-2026-22354","published":"2026-12-25T08:33:01Z","summary":"Malicious code in centaur-sdk (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"swiftfetch"},"versions":["2.34.2","2.34.3"]}],"id":"MAL-2026-22355","published":"2026-12-25T14:35:31Z","summary":"Malicious code in swiftfetch (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"chaostoolkit-turbulence"},"versions":["0.2.1"]}],"id":"MAL-2026-2239","published":"2026-03-26T16:32:17Z","summary":"Malicious code in chaostoolkit-turbulence (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"fluxhttp"},"versions":["1a1","1.0.1","1.0.2"]}],"id":"MAL-2026-2244","published":"2026-03-26T20:49:03Z","summary":"Malicious code in fluxhttp (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"requests-testik111"},"versions":["2.33.0"]}],"id":"MAL-2026-2245","published":"2026-03-26T21:35:07Z","summary":"Malicious code in requests-testik111 (PyPI)"}
