@@ -9335,6 +9335,8 @@
 {"affected":[{"package":{"ecosystem":"PyPI","name":"bitget-wallet-cli"},"versions":["1.0.0"]}],"id":"MAL-2026-22347","published":"2026-12-25T02:59:51Z","summary":"Malicious code in bitget-wallet-cli (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"bitget-wallet-mcp"},"versions":["1.0.0"]}],"id":"MAL-2026-22350","published":"2026-12-25T03:01:55Z","summary":"Malicious code in bitget-wallet-mcp (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"bitget-wallet-skill-cli"},"versions":["1.0.0"]}],"id":"MAL-2026-22351","published":"2026-12-25T03:03:14Z","summary":"Malicious code in bitget-wallet-skill-cli (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"httpfetch"},"versions":["1.0.0","1.1.0","2.0.0","2.1.0"]}],"id":"MAL-2026-22358","published":"2026-12-26T14:32:42Z","summary":"Malicious code in httpfetch (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"centaur-sdk-py"},"versions":["0.2.1","0.0.2","1.0.2","0.1.2"]}],"id":"MAL-2026-22366","published":"2026-12-27T06:17:55Z","summary":"Malicious code in centaur-sdk-py (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"magtape"},"versions":["0.3.0"]}],"id":"MAL-2026-2240","published":"2026-03-26T16:21:03Z","summary":"Malicious code in magtape (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"pacbot"},"versions":["1.0.1"]}],"id":"MAL-2026-2241","published":"2026-03-26T16:21:00Z","summary":"Malicious code in pacbot (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"somepentest-test-package"},"versions":["1.0.0"]}],"id":"MAL-2026-2242","published":"2026-03-26T20:06:44Z","summary":"Malicious code in somepentest-test-package (PyPI)"}

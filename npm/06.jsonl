@@ -28701,6 +28701,8 @@
 {"affected":[{"package":{"ecosystem":"npm","name":"mtsso-client-credentials"},"versions":["10.1.0"]}],"id":"MAL-2026-22338","published":"2026-12-24T20:12:58Z","summary":"Malicious code in mtsso-client-credentials (npm)"}
 {"affected":[{"package":{"ecosystem":"npm","name":"security-install-analytics"},"versions":["1.0.0"]}],"id":"MAL-2026-2234","published":"2026-03-26T11:24:02Z","summary":"Malicious code in security-install-analytics (npm)"}
 {"affected":[{"package":{"ecosystem":"npm","name":"@zervonexdev/baileys"},"versions":["6.0.4"]}],"id":"MAL-2026-22352","published":"2026-12-25T03:45:54Z","summary":"Malicious code in @zervonexdev/baileys (npm)"}
+{"affected":[{"package":{"ecosystem":"npm","name":"epismo"},"versions":["1.42.0"]}],"aliases":["GHSA-h7vp-6jqg-xxgm"],"id":"MAL-2026-22359","published":"2026-12-26T18:42:23Z","summary":"Malicious code in epismo (npm)"}
+{"affected":[{"package":{"ecosystem":"npm","name":"vega-player-demos"},"versions":["4.7.13"]}],"id":"MAL-2026-22365","published":"2026-12-27T06:18:39Z","summary":"Malicious code in vega-player-demos (npm)"}
 {"affected":[{"package":{"ecosystem":"npm","name":"payerpath-customer-lib"},"versions":["99.0.0"]}],"id":"MAL-2026-2276","published":"2026-03-28T14:45:51Z","summary":"Malicious code in payerpath-customer-lib (npm)"}
 {"affected":[{"package":{"ecosystem":"npm","name":"merchservicingnodeserv"},"versions":["99.13.9"]}],"id":"MAL-2026-2288","published":"2026-03-29T11:50:39Z","summary":"Malicious code in merchservicingnodeserv (npm)"}
 {"affected":[{"package":{"ecosystem":"npm","name":"earthengine-api"},"versions":["9.0.0"]}],"id":"MAL-2026-2297","published":"2026-03-30T01:40:30Z","summary":"Malicious code in earthengine-api (npm)"}
