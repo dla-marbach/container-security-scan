@@ -29371,3 +29371,4 @@
 {"affected":[{"package":{"ecosystem":"npm","name":"vl-ui-accessibility"},"versions":["99.99.1"]}],"id":"MAL-2026-987","published":"2026-02-22T20:10:05Z","summary":"Malicious code in vl-ui-accessibility (npm)"}
 {"affected":[{"package":{"ecosystem":"npm","name":"vl-ui-checkbox"},"versions":["10.1.1"]}],"id":"MAL-2026-993","published":"2026-02-22T20:34:08Z","summary":"Malicious code in vl-ui-checkbox (npm)"}
 {"affected":[{"package":{"ecosystem":"npm","name":"rbxm-tools"},"ranges":[{"events":[{"introduced":"0"}],"type":"SEMVER"}]}],"aliases":["GHSA-qjfg-ppv8-33mh"],"id":"MAL-2026-998","published":"2026-02-23T02:14:37Z","summary":"Malicious code in rbxm-tools (npm)"}
+{"affected":[{"package":{"ecosystem":"npm","name":"ssrce-pkgpub-probe-cec9d9"},"versions":["1.1.15"]}],"id":"MAL-2027-1","published":"2027-01-01T03:03:25Z","summary":"Malicious code in ssrce-pkgpub-probe-cec9d9 (npm)"}

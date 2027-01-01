@@ -9232,6 +9232,7 @@
 {"affected":[{"package":{"ecosystem":"PyPI","name":"wallet-tools-mcp"},"versions":["0.2.0"]}],"id":"MAL-2026-22523","published":"2026-12-30T23:19:20Z","summary":"Malicious code in wallet-tools-mcp (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"chain-wallet-mcp"},"versions":["0.1.0","0.2.0","0.3.0","0.4.0"]}],"id":"MAL-2026-22528","published":"2026-12-31T02:53:20Z","summary":"Malicious code in chain-wallet-mcp (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"coinbase-mcp"},"versions":["0.1.0","0.2.0","0.3.0","0.4.0"]}],"id":"MAL-2026-22529","published":"2026-12-31T02:56:18Z","summary":"Malicious code in coinbase-mcp (PyPI)"}
+{"affected":[{"package":{"ecosystem":"PyPI","name":"ankitx-helper"},"versions":["1.0.0","1.0.1"]}],"id":"MAL-2026-22537","published":"2026-12-31T12:41:13Z","summary":"Malicious code in ankitx-helper (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"copytrading"},"versions":["2.33.0"]}],"id":"MAL-2026-2270","published":"2026-03-27T16:50:02Z","summary":"Malicious code in copytrading (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"metamask-api"},"versions":["2.33.0"]}],"id":"MAL-2026-2271","published":"2026-03-27T16:47:31Z","summary":"Malicious code in metamask-api (PyPI)"}
 {"affected":[{"package":{"ecosystem":"PyPI","name":"solana-api"},"versions":["2.33.0"]}],"id":"MAL-2026-2272","published":"2026-03-27T16:44:41Z","summary":"Malicious code in solana-api (PyPI)"}
