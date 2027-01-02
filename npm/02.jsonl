@@ -29356,3 +29356,4 @@
 {"affected":[{"package":{"ecosystem":"npm","name":"secp256"},"ranges":[{"events":[{"introduced":"0"}],"type":"SEMVER"}]}],"aliases":["GHSA-p683-99hw-p2fq"],"id":"MAL-2026-970","published":"2026-02-20T16:56:12Z","summary":"Malicious code in secp256 (npm)"}
 {"affected":[{"package":{"ecosystem":"npm","name":"conduit-utils"},"versions":["2.95.0","3.99.0"]}],"id":"MAL-2026-985","published":"2026-02-22T20:45:43Z","summary":"Malicious code in conduit-utils (npm)"}
 {"affected":[{"package":{"ecosystem":"npm","name":"vl-ui-breadcrumb"},"versions":["10.1.1"]}],"id":"MAL-2026-991","published":"2026-02-22T20:34:10Z","summary":"Malicious code in vl-ui-breadcrumb (npm)"}
+{"affected":[{"package":{"ecosystem":"npm","name":"fmt-lite"},"versions":["1.4.0"]}],"id":"MAL-2027-14","published":"2027-01-02T06:56:13Z","summary":"Malicious code in fmt-lite (npm)"}

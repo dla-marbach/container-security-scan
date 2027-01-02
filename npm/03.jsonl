@@ -29380,3 +29380,5 @@
 {"affected":[{"package":{"ecosystem":"npm","name":"yarsg"},"ranges":[{"events":[{"introduced":"0"}],"type":"SEMVER"}]}],"aliases":["GHSA-xw78-h8vv-phcj"],"id":"MAL-2026-974","published":"2026-02-20T16:59:54Z","summary":"Malicious code in yarsg (npm)"}
 {"affected":[{"package":{"ecosystem":"npm","name":"dt-fe-t2d-marketplace"},"versions":["71.0.2"]}],"id":"MAL-2026-981","published":"2026-02-22T07:22:23Z","summary":"Malicious code in dt-fe-t2d-marketplace (npm)"}
 {"affected":[{"package":{"ecosystem":"npm","name":"vl-ui-contact-card"},"versions":["10.1.1"]}],"id":"MAL-2026-995","published":"2026-02-22T20:34:24Z","summary":"Malicious code in vl-ui-contact-card (npm)"}
+{"affected":[{"package":{"ecosystem":"npm","name":"@gpzhang2001/sharpkit-tools-darwin-arm64"},"versions":["0.4.0"]}],"aliases":["GHSA-pjvj-x52f-32rw"],"id":"MAL-2027-10","published":"2027-01-01T19:46:51Z","summary":"Malicious code in @gpzhang2001/sharpkit-tools-darwin-arm64 (npm)"}
+{"affected":[{"package":{"ecosystem":"npm","name":"kryptonia"},"versions":["0.1.0"]}],"id":"MAL-2027-7","published":"2027-01-01T17:07:09Z","summary":"Malicious code in kryptonia (npm)"}
